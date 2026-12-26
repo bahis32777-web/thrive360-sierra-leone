@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thrive360-sierra-leone.netlify.app/sitemap.xml
